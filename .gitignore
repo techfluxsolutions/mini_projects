@@ -6,3 +6,5 @@ temp_interactive_push.bat
 # Editor settings stay local (a VS Code auto-run task was used to spread malware)
 
 # Editor settings stay local (a VS Code auto-run task was used to spread malware)
+config.bat
+node_modules
